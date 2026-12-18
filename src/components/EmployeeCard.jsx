@@ -5,6 +5,7 @@ export default function EmployeeCard({ employee, resume, hasResume, onViewResume
     ? resume.certifications.filter(cert => String(cert).trim().length > 0)
     : [];
   const experience = (resume?.resume_experience || '').trim() || `${employee.experience_years} years`;
+  const experienceSummary = `${employee.designation} with ${experience} in ${employee.role_category}, focused on ${employee.primary_skills}${employee.assigned_project ? ` and currently aligned to ${employee.assigned_project}` : ''}.`;
 
   const initials = employee.name
     .split(' ')
@@ -49,8 +50,11 @@ export default function EmployeeCard({ employee, resume, hasResume, onViewResume
             <i className="fas fa-user-check"></i> Profile Snapshot:
           </span>
           <div className="detail-value profile-snapshot">
-            <p><strong>Certifications:</strong> {certifications.length > 0 ? certifications.join(', ') : 'Not provided'}</p>
+            <p><strong>Certifications:</strong> {certifications.length > 0 ? certifications.join(', ') : 'Not provided in resume'}</p>
             <p><strong>Experience:</strong> {experience}</p>
+            {certifications.length === 0 && (
+              <p><strong>Summary:</strong> {experienceSummary}</p>
+            )}
           </div>
         </div>
 
