@@ -1,0 +1,198 @@
+.team-directory-page {
+  animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.directory-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.directory-header h1 {
+  font-size: 2.5rem;
+  color: var(--rsi-primary);
+  margin-bottom: 0.5rem;
+}
+
+.directory-header p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.directory-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Role Section */
+.role-section {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  margin: -2rem -2rem 2rem -2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background: var(--rsi-primary);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  user-select: none;
+  border-bottom: 2px solid var(--rsi-accent);
+}
+
+.section-header:hover {
+  background: #004080;
+}
+
+.role-toggle-icon {
+  display: flex;
+  align-items: center;
+  margin-right: 0.75rem;
+  color: var(--rsi-gold);
+  font-size: 1rem;
+}
+
+.role-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.role-title i {
+  font-size: 1.3rem;
+}
+
+.member-count {
+  background: var(--rsi-gold);
+  color: var(--rsi-primary);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* Experience Groups */
+.experience-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.experience-group {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.subsection-header {
+  background: var(--rsi-light);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  user-select: none;
+}
+
+.subsection-header:hover {
+  background: #d9e6ff;
+}
+
+.toggle-icon {
+  display: flex;
+  align-items: center;
+  color: var(--rsi-accent);
+  transition: transform 0.3s ease;
+}
+
+.experience-label {
+  font-weight: 600;
+  color: var(--rsi-primary);
+  flex: 1;
+}
+
+.experience-count {
+  background: var(--rsi-accent);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Employees Grid */
+.employees-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  padding: 1.5rem;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .employees-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .directory-header h1 {
+    font-size: 2rem;
+  }
+
+  .role-section {
+    padding: 1.5rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .employees-grid {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .subsection-header {
+    padding: 0.75rem;
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "data_engineering_hierarchy": {
+    "title": "Data Engineering Career Hierarchy",
+    "description": "Experience-based career progression in Data Engineering",
+    "levels": [
+      {
+        "level": 1,
+        "title": "Data Engineer",
+        "experience_range": "0-4 years",
+        "experience_min": 0,
+        "experience_max": 4,
+        "designations": [
+          "Databricks Developer",
+          "Snowflake Developer",
+          "Senior Databricks Developer",
+          "Senior Snowflake Developer"
+        ],
+        "description": "Entry to mid-level data engineers with foundational skills",
+        "count": 20
+      },
+      {
+        "level": 2,
+        "title": "Senior Data Engineer",
+        "experience_range": "4-8 years",
+        "experience_min": 4,
+        "experience_max": 8,
+        "designations": [
+          "Snowflake Lead",
+          "Senior Databricks Developer",
+          "Senior Snowflake Developer"
+        ],
+        "description": "Experienced data engineers with leadership capabilities",
+        "count": 8
+      },
+      {
+        "level": 3,
+        "title": "Tech Lead",
+        "experience_range": "8-11 years",
+        "experience_min": 8,
+        "experience_max": 11,
+        "designations": [
+          "Tech Lead",
+          "Technical Lead",
+          "Snowflake Lead"
+        ],
+        "description": "Technical leaders overseeing data engineering initiatives",
+        "count": 2
+      },
+      {
+        "level": 4,
+        "title": "Technical Architect",
+        "experience_range": "11+ years",
+        "experience_min": 11,
+        "experience_max": null,
+        "designations": [
+          "Databricks Architectect",
+          "Snowflake Architect",
+          "Senior Technical Architect"
+        ],
+        "description": "Strategic architects designing data infrastructure and solutions",
+        "count": 5
+      },
+      {
+        "level": 5,
+        "title": "Technical Project Manager",
+        "experience_range": "12+ years",
+        "experience_min": 12,
+        "experience_max": null,
+        "designations": [
+          "Technical Project Manager"
+        ],
+        "description": "Project managers with deep technical expertise",
+        "count": 1
+      }
+    ],
+    "skills_by_level": {
+      "Data Engineer": [
+        "Data Pipeline Development",
+        "SQL & Database Design",
+        "ETL/ELT Processes",
+        "Version Control",
+        "Cloud Platforms (Snowflake, Databricks)"
+      ],
+      "Senior Data Engineer": [
+        "Architecture Design",
+        "Performance Optimization",
+        "Mentoring Junior Engineers",
+        "Advanced SQL",
+        "Data Quality & Governance"
+      ],
+      "Tech Lead": [
+        "Team Leadership",
+        "Technical Strategy",
+        "System Design",
+        "Code Review & Standards",
+        "Cross-functional Collaboration"
+      ],
+      "Technical Architect": [
+        "Enterprise Architecture",
+        "Strategic Planning",
+        "Technology Stack Selection",
+        "Risk Assessment",
+        "Innovation & R&D"
+      ],
+      "Technical Project Manager": [
+        "Project Planning & Execution",
+        "Stakeholder Management",
+        "Resource Allocation",
+        "Risk & Timeline Management",
+        "Technical Decision Making"
+      ]
+    },
+    "technology_stack": {
+      "tools": [
+        "Snowflake",
+        "Databricks",
+        "Apache Spark",
+        "SQL",
+        "Python",
+        "Git/GitHub"
+      ],
+      "clouds": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
+    }
+  },
+  "employee_level_mapping": {
+    "note": "This mapping is generated based on experience_years and experience_range fields in employees.json",
+    "last_updated": "2026-12-18",
+    "total_data_engineers": 34
+  }
+}
