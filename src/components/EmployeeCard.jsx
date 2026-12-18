@@ -1,8 +1,41 @@
 import '../styles/EmployeeCard.css';
 
 export default function EmployeeCard({ employee, hasResume, onViewResume }) {
-  const email = employee.email_id ? employee.email_id.trim() : '';
-  const hasEmail = email.length > 0;
+  const extractSummaryItems = (keys) => {
+    for (const key of keys) {
+      const value = employee[key];
+      if (!value) continue;
+
+      if (Array.isArray(value)) {
+        const cleaned = value
+          .map(item => String(item).trim())
+          .filter(Boolean);
+        if (cleaned.length > 0) return cleaned;
+      } else {
+        const parts = String(value)
+          .split(/[,;|]/)
+          .map(part => part.trim())
+          .filter(Boolean);
+        if (parts.length > 0) return parts;
+      }
+    }
+
+    return [];
+  };
+
+  const certifications = extractSummaryItems([
+    'certifications',
+    'certification',
+    'certificates',
+    'certificate'
+  ]);
+  const projectExposure = extractSummaryItems([
+    'past_project_exposure',
+    'project_exposure',
+    'past_projects',
+    'project_history',
+    'assigned_project'
+  ]);
 
   const initials = employee.name
     .split(' ')
@@ -44,15 +77,12 @@ export default function EmployeeCard({ employee, hasResume, onViewResume }) {
 
         <div className="detail-row">
           <span className="detail-label">
-            <i className="fas fa-envelope"></i> Email:
+            <i className="fas fa-user-check"></i> Profile Snapshot:
           </span>
-          {hasEmail ? (
-            <a href={`mailto:${email}`} className="detail-value email-link">
-              {email}
-            </a>
-          ) : (
-            <span className="detail-value">N/A</span>
-          )}
+          <div className="detail-value profile-snapshot">
+            <p><strong>Certifications:</strong> {certifications.length > 0 ? certifications.join(', ') : 'Not provided'}</p>
+            <p><strong>Project Exposure:</strong> {projectExposure.length > 0 ? projectExposure.join(', ') : 'Not provided'}</p>
+          </div>
         </div>
 
         <div className="detail-row">
