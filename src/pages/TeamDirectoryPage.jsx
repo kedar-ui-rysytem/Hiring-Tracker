@@ -64,11 +64,56 @@ export default function TeamDirectoryPage() {
 
   const findResume = (employeeName) => {
     if (!resumeMapping.resumes) return null;
-    for (const [key, resume] of Object.entries(resumeMapping.resumes)) {
-      if (resume.employee_names && resume.employee_names.includes(employeeName)) {
+
+    const normalizeName = (name) =>
+      String(name || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+    const normalizedEmployeeName = normalizeName(employeeName);
+    if (!normalizedEmployeeName) return null;
+
+    const employeeTokens = normalizedEmployeeName.split(' ').filter(Boolean);
+
+    // Pass 1: strict normalized equality
+    for (const [, resume] of Object.entries(resumeMapping.resumes)) {
+      if (!resume.employee_names) continue;
+
+      const hasExactMatch = resume.employee_names.some((name) => {
+        return normalizeName(name) === normalizedEmployeeName;
+      });
+
+      if (hasExactMatch) {
         return resume;
       }
     }
+
+    // Pass 2: permissive token/substring match for short names like "Naushad"
+    for (const [, resume] of Object.entries(resumeMapping.resumes)) {
+      if (!resume.employee_names) continue;
+
+      const hasLooseMatch = resume.employee_names.some((name) => {
+        const normalizedResumeName = normalizeName(name);
+        if (!normalizedResumeName) return false;
+
+        if (
+          normalizedResumeName.includes(normalizedEmployeeName) ||
+          normalizedEmployeeName.includes(normalizedResumeName)
+        ) {
+          return true;
+        }
+
+        const resumeTokens = normalizedResumeName.split(' ').filter(Boolean);
+        return employeeTokens.every((token) => resumeTokens.includes(token));
+      });
+
+      if (hasLooseMatch) {
+        return resume;
+      }
+    }
+
     return null;
   };
 
