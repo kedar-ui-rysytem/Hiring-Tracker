@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import '../styles/HomePage.css';
 
 export default function HomePage() {
+  const baseUrl = import.meta.env.BASE_URL;
   const [employees, setEmployees] = useState([]);
   const [stats, setStats] = useState({
     total: 0,
@@ -14,7 +15,7 @@ export default function HomePage() {
   useEffect(() => {
     const loadEmployees = async () => {
       try {
-        const response = await fetch('/employees.json');
+        const response = await fetch(`${baseUrl}employees.json`);
         const data = await response.json();
         setEmployees(data);
 
@@ -32,7 +33,7 @@ export default function HomePage() {
     };
 
     loadEmployees();
-  }, []);
+  }, [baseUrl]);
 
   const handleExpNavigation = (role, exp) => {
     // Store the target section in sessionStorage for the TeamDirectoryPage to navigate to

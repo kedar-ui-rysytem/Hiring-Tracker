@@ -9,6 +9,7 @@ pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 export default function ResumeModal({ employee, resume, onClose }) {
   const pdfViewerRef = useRef(null);
   const canvasRef = useRef(null);
+  const resumeUrl = resume ? `${import.meta.env.BASE_URL}resumes/${encodeURIComponent(resume.file)}` : '';
 
   useEffect(() => {
     if (!resume || !pdfViewerRef.current) return;
@@ -29,8 +30,7 @@ export default function ResumeModal({ employee, resume, onClose }) {
 
     const loadPdf = async () => {
       try {
-        const pdfUrl = `/resumes/${resume.file}`;
-        const pdf = await pdfjsLib.getDocument(pdfUrl).promise;
+        const pdf = await pdfjsLib.getDocument(resumeUrl).promise;
         const page = await pdf.getPage(1);
         
         const canvas = document.createElement('canvas');
@@ -76,7 +76,7 @@ export default function ResumeModal({ employee, resume, onClose }) {
     };
 
     loadPdf();
-  }, [resume]);
+  }, [resume, resumeUrl]);
 
   if (!resume) {
     return (
@@ -140,10 +140,10 @@ export default function ResumeModal({ employee, resume, onClose }) {
           </div>
 
           <div className="modal-actions">
-            <a href={`/resumes/${resume.file}`} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <a href={resumeUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
               <i className="fas fa-external-link-alt"></i> Open in New Tab
             </a>
-            <a href={`/resumes/${resume.file}`} download className="btn btn-primary">
+            <a href={resumeUrl} download className="btn btn-primary">
               <i className="fas fa-download"></i> Download
             </a>
           </div>

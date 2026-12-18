@@ -6,7 +6,7 @@ import './styles/App.css';
 
 export default function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <div className="app">
         <nav className="navbar">
           <div className="navbar-container">

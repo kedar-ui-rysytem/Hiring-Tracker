@@ -4,6 +4,7 @@ import ResumeModal from '../components/ResumeModal';
 import '../styles/TeamDirectoryPage.css';
 
 export default function TeamDirectoryPage() {
+  const baseUrl = import.meta.env.BASE_URL;
   const [employees, setEmployees] = useState([]);
   const [resumeMapping, setResumeMapping] = useState({});
   const [expandedSections, setExpandedSections] = useState({});
@@ -14,11 +15,11 @@ export default function TeamDirectoryPage() {
   useEffect(() => {
     const loadData = async () => {
       try {
-        const empResponse = await fetch('/employees.json');
+        const empResponse = await fetch(`${baseUrl}employees.json`);
         const empData = await empResponse.json();
         setEmployees(empData);
 
-        const mapResponse = await fetch('/resume_mapping.json');
+        const mapResponse = await fetch(`${baseUrl}resume_mapping.json`);
         const mapData = await mapResponse.json();
         setResumeMapping(mapData);
       } catch (error) {
@@ -27,7 +28,7 @@ export default function TeamDirectoryPage() {
     };
 
     loadData();
-  }, []);
+  }, [baseUrl]);
 
   useEffect(() => {
     // Check if we need to expand and scroll to a specific section

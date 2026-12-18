@@ -14,3 +14,12 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the Oxlint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+## Deploying to GitHub Pages
+
+This repository is configured for GitHub Pages deployment from the `main` branch via [deploy-pages.yml](./.github/workflows/deploy-pages.yml).
+
+1. Push changes to `main`.
+2. In GitHub, open **Settings > Pages** and ensure **Source** is set to **GitHub Actions**.
+3. Wait for the **Deploy to GitHub Pages** workflow to complete.
+4. Open: `https://kedar-ui-rysytem.github.io/Hiring-Tracker/`

@@ -2,12 +2,13 @@ import React, { useState, useEffect } from 'react';
 import '../styles/DataEngineeringHierarchy.css';
 
 export default function DataEngineeringHierarchy({ employees }) {
+  const baseUrl = import.meta.env.BASE_URL;
   const [hierarchy, setHierarchy] = useState({});
   const [selectedLevel, setSelectedLevel] = useState(null);
 
   useEffect(() => {
     // Load hierarchy mapping
-    fetch('/hierarchy_mapping.json')
+    fetch(`${baseUrl}hierarchy_mapping.json`)
       .then((res) => res.json())
       .then((data) => {
         const levels = data.data_engineering_hierarchy.levels;
@@ -47,7 +48,7 @@ export default function DataEngineeringHierarchy({ employees }) {
 
         setHierarchy(grouped);
       });
-  }, [employees]);
+  }, [baseUrl, employees]);
 
   const getLevelColor = (level) => {
     const colors = {
