@@ -2,103 +2,241 @@
   "resumes": {
     "Jennisha": {
       "file": "Jennisha_Resume.pdf",
-      "employee_names": ["Jennisha Raju", "Jennisha"],
-      "status": "available"
+      "employee_names": [
+        "Jennisha Raju",
+        "Jennisha"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": []
     },
     "Nikhil_Rajas": {
       "file": "Nikhil Rajas.pdf",
-      "employee_names": ["Nikhil Rajas"],
-      "status": "available"
+      "employee_names": [
+        "Nikhil Rajas"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": [
+        "Databricks Certified Data Engineer Associate",
+        "Microsoft Certified: Azure Fundamentals (AZ-900)"
+      ]
     },
     "Rajaram_R": {
       "file": "Rajaram_R_20336.pdf",
-      "employee_names": ["Rajaram R", "Rajaram"],
-      "status": "available"
+      "employee_names": [
+        "Rajaram R",
+        "Rajaram"
+      ],
+      "status": "available",
+      "resume_experience": "4.6 years",
+      "certifications": [
+        "Oracle Database SQL Certified Associate",
+        "AWS Certified Solutions Architect Associate (SAA-C03)",
+        "Oracle Cloud Infrastructure (OCI) Generative AI Certified Professional",
+        "Snowflake certifications"
+      ]
     },
     "Sagar_Kumar_Bala": {
       "file": "Sagar_Kumar_Bala_SrDE_Databricks.pdf",
-      "employee_names": ["Sagar KumarBala", "Sagar Kumar Bala"],
-      "status": "available"
+      "employee_names": [
+        "Sagar KumarBala",
+        "Sagar Kumar Bala"
+      ],
+      "status": "available",
+      "resume_experience": "",
+      "certifications": []
     },
     "Shravani_More": {
       "file": "ShravaniMoreDataEngineer4YOE.pdf",
-      "employee_names": ["Shravani Pandurang More", "Shravani More"],
-      "status": "available"
+      "employee_names": [
+        "Shravani Pandurang More",
+        "Shravani More"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": [
+        "Microsoft: DP-203, AZ-900, DP-900"
+      ]
     },
     "Nehal_Raut": {
       "file": "Nehal_Raut_RSI.docx",
-      "employee_names": ["Nehal Raut"],
-      "status": "available"
+      "employee_names": [
+        "Nehal Raut"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": []
     },
     "Vini_Bhatia": {
       "file": "Vini_Bhatia_Resume.docx",
-      "employee_names": ["Vini Bhatia"],
-      "status": "available"
+      "employee_names": [
+        "Vini Bhatia"
+      ],
+      "status": "available",
+      "resume_experience": "8 years",
+      "certifications": []
     },
     "Saksham_Suri": {
       "file": "Saksham_Suri_RSI_Resume.docx",
-      "employee_names": ["Saksham Suri"],
-      "status": "available"
+      "employee_names": [
+        "Saksham Suri"
+      ],
+      "status": "available",
+      "resume_experience": "4.5 years",
+      "certifications": [
+        "Databricks Certified Generative AI Engineer Associate",
+        "Databricks Certified Data Engineer Professional",
+        "Microsoft Certified: AZ-900 - Microsoft Azure Fundamentals"
+      ]
     },
     "Maddi_Reddy_G": {
       "file": "Maddi_Reddy_G_Data_Engineer_Resume  RSi.pdf",
-      "employee_names": ["Maddi Reddy G", "Maddi Reddy"],
-      "status": "available"
+      "employee_names": [
+        "Maddi Reddy G",
+        "Maddi Reddy"
+      ],
+      "status": "available",
+      "resume_experience": "",
+      "certifications": [
+        "Databricks Certified Data Engineer",
+        "Databricks Certified Data Engineer Associate Databricks",
+        "AWS Certified Solutions Architect Associate Amazon Web Services (Validation ID",
+        "Claude Certified Associate Foundations Anthropic"
+      ]
     },
     "Aditee_Dombale": {
       "file": "Aditee_Dombale_RSI_Resume (1).docx",
-      "employee_names": ["Aditee Dombale"],
-      "status": "available"
+      "employee_names": [
+        "Aditee Dombale"
+      ],
+      "status": "available",
+      "resume_experience": "5.5 years",
+      "certifications": [
+        "Microsoft Certified: Azure Data Engineer Associate (DP-203), valid through Dec 2025",
+        "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "Databricks Certified Data Engineer Associate, in progress",
+        "Microsoft certified: azure data engineer associate (dp-203)"
+      ]
     },
     "Vishal_Shinde": {
       "file": "RSI_VISHAL_SHINDE_RESUME_20411.pdf",
-      "employee_names": ["Vishal Shinde"],
-      "status": "available"
+      "employee_names": [
+        "Vishal Shinde"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": []
     },
     "Rohith_Jonnadula": {
       "file": "Rohith Jonnadula Snowflake Lead.docx",
-      "employee_names": ["Jonnadula Rohith", "Rohith Jonnadula"],
-      "status": "available"
+      "employee_names": [
+        "Jonnadula Rohith",
+        "Rohith Jonnadula"
+      ],
+      "status": "available",
+      "resume_experience": "12 years",
+      "certifications": []
     },
     "Shravani_More_Alt": {
       "file": "Shravani More - Data Engineer - RSI.docx",
-      "employee_names": ["Shravani Pandurang More", "Shravani More"],
-      "status": "available"
+      "employee_names": [
+        "Shravani Pandurang More",
+        "Shravani More"
+      ],
+      "status": "available",
+      "resume_experience": "",
+      "certifications": [
+        "Microsoft Certified: DP-203, AZ-900, DP-900",
+        "Microsoft certified: dp-203"
+      ]
     },
     "Sagar_Kumar_Bala_Alt": {
       "file": "Sagar_Kumar_Bala_SDE_Databricks_4.11YOE.docx",
-      "employee_names": ["Sagar KumarBala", "Sagar Kumar Bala"],
-      "status": "available"
+      "employee_names": [
+        "Sagar KumarBala",
+        "Sagar Kumar Bala"
+      ],
+      "status": "available",
+      "resume_experience": "4.11 years",
+      "certifications": [
+        "Databricks Certified Data Engineer Professional",
+        "Databricks Certified Data Engineer Associate"
+      ]
     },
     "Snehal_Bhakre": {
       "file": "RSI_SnehalBhakre_Resume.docx",
-      "employee_names": ["Snehal Bhakre"],
-      "status": "available"
+      "employee_names": [
+        "Snehal Bhakre"
+      ],
+      "status": "available",
+      "resume_experience": "",
+      "certifications": []
     },
     "Rajaram_R_Alt": {
       "file": "Rajaram_R_20336_RSI_Resume-1.docx.PDF",
-      "employee_names": ["Rajaram R", "Rajaram"],
-      "status": "available"
+      "employee_names": [
+        "Rajaram R",
+        "Rajaram"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": [
+        "|| Certifications",
+        "Oracle Database SQL Certified Associate",
+        "AWS Certified Solutions Architect Associate (SAA-C03)",
+        "Oracle Cloud Infrastructure (OCI) Generative AI Certified Professional"
+      ]
     },
     "Jitendra_Sanodiya": {
       "file": "Jitendra Sanodiya _ 11 Years.pdf",
-      "employee_names": ["Jitendra Sanodiya", "Jitendra"],
-      "status": "available"
+      "employee_names": [
+        "Jitendra Sanodiya",
+        "Jitendra"
+      ],
+      "status": "available",
+      "resume_experience": "11 years",
+      "certifications": [
+        "Certifications & Qualifications",
+        "Databricks Certified Associate Data Engineer",
+        "Databricks Certified Associate Developer Apache Spark 3.0",
+        "DP-700: Microsoft Certified Azure Data Engineer Associate"
+      ]
     },
     "Mahammad_Naushad": {
       "file": "Mahammad Naushad Resume.docx",
-      "employee_names": ["Mahammad Naushad"],
-      "status": "available"
+      "employee_names": [
+        "Mahammad Naushad"
+      ],
+      "status": "available",
+      "resume_experience": "8 years",
+      "certifications": [
+        "Databricks Certified Data Engineer Professional (In Progress)",
+        "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "Microsoft Certified: Power BI Data Analyst (PL-300 / DA-100)"
+      ]
     },
     "Manoj_Kumar_Das": {
       "file": "Manoj Kumar Das_Data Architect.docx",
-      "employee_names": ["Manoj Kumar Das"],
-      "status": "available"
+      "employee_names": [
+        "Manoj Kumar Das"
+      ],
+      "status": "available",
+      "resume_experience": "",
+      "certifications": []
     },
     "Prathish_P": {
       "file": "Novigo_PrathishP_Data Engineer_4.1 year.pdf",
-      "employee_names": ["Prathish P", "Prathish"],
-      "status": "available"
+      "employee_names": [
+        "Prathish P",
+        "Prathish"
+      ],
+      "status": "available",
+      "resume_experience": "4 years",
+      "certifications": [
+        "Certifications & Awards",
+        "Databricks Certified Data Engineer Associate May 2026"
+      ]
     }
   },
   "total_available": 20,

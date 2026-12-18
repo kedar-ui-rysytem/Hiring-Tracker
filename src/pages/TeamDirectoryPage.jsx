@@ -182,6 +182,7 @@ export default function TeamDirectoryPage() {
                                 <EmployeeCard
                                   key={employee.emp_id}
                                   employee={employee}
+                                  resume={resume}
                                   hasResume={!!resume}
                                   onViewResume={() => handleViewResume(employee)}
                                 />
